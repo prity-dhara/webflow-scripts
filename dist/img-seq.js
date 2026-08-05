@@ -483,4 +483,3 @@
     return new ImageSequence();
   };
 })();
-
