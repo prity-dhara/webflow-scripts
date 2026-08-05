@@ -484,35 +484,3 @@
   };
 })();
 </script>
-
-<script>
-const boot = () => {
-  window.initImageSequence({
-    wrap: "[hero-wrap]",
-    canvas: ".hero_canvas",
-
-    deskLow:
-      "https://cdn.prod.website-files.com/6a66e006289adff31f2db49a/6a72e98529b8c538ef0e853d_927179aecbd8d28c50d836273c06eaa4_desktop-frames-cleaned.txt",
-
-    mobLow:
-      "https://cdn.prod.website-files.com/6a66e006289adff31f2db49a/6a72e98529b8c538ef0e853d_927179aecbd8d28c50d836273c06eaa4_desktop-frames-cleaned.txt",
-
-    label: "hero-seq",
-    start: "top top",
-    end: "bottom bottom"
-  });
-};
-
-if (window.Webflow?.push) {
-  window.Webflow.push(boot);
-} else if (
-  document.readyState === "loading"
-) {
-  document.addEventListener(
-    "DOMContentLoaded",
-    boot,
-    { once: true }
-  );
-} else {
-  boot();
-}
