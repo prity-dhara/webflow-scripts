@@ -483,4 +483,4 @@
     return new ImageSequence();
   };
 })();
-</script>
+
